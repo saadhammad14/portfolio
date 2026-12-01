@@ -10,7 +10,7 @@ From landslide segmentation on satellite imagery to production RAG systems, I tu
 
 - 🛰️ Geospatial AI & Remote Sensing
 - 🤖 Generative AI & MLOps
-- 📄 Published research (IEEE GRSL)
+- 📄 Published research (IEEE GRSL) & APGARSS 2026
 - Paper link: **https://ieeexplore.ieee.org/abstract/document/11430533**
 - Dataset link: **https://zenodo.org/records/21065148**
 
